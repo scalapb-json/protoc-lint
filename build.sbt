@@ -153,7 +153,7 @@ val protocLint = projectMatrix
     name := UpdateReadme.projectName,
     libraryDependencies ++= Seq(
       "com.google.protobuf" % "protobuf-java-util" % "3.25.9",
-      "io.github.argonaut-io" %% "argonaut" % "6.3.13"
+      "io.github.argonaut-io" %% "argonaut" % "6.3.14"
     )
   )
   .enablePlugins(ScriptedPlugin)
