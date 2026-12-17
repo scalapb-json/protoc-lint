@@ -29,7 +29,7 @@ val scriptedSettings = Seq(
   pluginCrossBuild / sbtVersion := {
     scalaBinaryVersion.value match {
       case "2.12" =>
-        "1.12.13"
+        "1.13.2"
       case _ =>
         sbtVersion.value
     }
