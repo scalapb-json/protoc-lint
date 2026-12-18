@@ -152,7 +152,7 @@ val protocLint = projectMatrix
     (Compile / unmanagedResources) += (LocalRootProject / baseDirectory).value / "LICENSE.txt",
     name := UpdateReadme.projectName,
     libraryDependencies ++= Seq(
-      "com.google.protobuf" % "protobuf-java-util" % "4.37.0",
+      "com.google.protobuf" % "protobuf-java-util" % "4.37.1",
       "io.github.argonaut-io" %% "argonaut" % "6.3.14"
     )
   )
